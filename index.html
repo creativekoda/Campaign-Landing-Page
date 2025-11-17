@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Welfare Director Campaign</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #0a1931;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+  }
+      .name {
+      font-size: 26px;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #fff;
+    }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #1a3d63;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-badge {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, #b3cfeb, #0a1931);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+  }
+  nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #fff;
+    background:linear-gradient(135deg, #b3cfeb, #0a1931);
+  }
+  nav a:hover {
+    background: linear-gradient(135deg, #b3cfeb, #0a1931);
+  }
+  .container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  h1, h2 {
+    color: #fff;
+  }
+  .slogan-box {
+    margin-top: 20px;
+    background: #1a3d63;
+    border: 2px dashed #fff;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  .hashtags span {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 12px;
+    background: #0a1931;
+    border-radius: 20px;
+    font-size: 13px;
+  }
+  .btn {
+    padding: 12px 20px;
+    background: #1a3d63;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .btn:hover { background: #b3cfe5; }
+   @media (max-width: 600px) {
+      h1 { font-size: 32px; }
+      .slogan { font-size: 18px; }
+      a { font-size: 16px; padding: 10px 20px; }
+      #stressMeter { width: 150px; height: 150px; font-size: 18px; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-badge">W</div>
+    <div>
+      <strong>Welfare Campaign — Your Welfare, My Mission</strong>
+      
+
+    </div>
+  </div>
+
+ <!-- <nav>
+    <a href="#plan">Plan</a>
+    <a href="#manifesto">Manifesto</a>
+    <a href="#support">Support</a>
+  </nav>-->
+</header>
+
+<div class="container">
+     <div class="name">Enietan-Matthews Stephanie</div>
+  <h1>Less Stress. More Comfort. More Vibes.</h1>
+  <p>Hey everyone 😄,
+    
+
+I’m running for Welfare Director to actually fix things, reduce wahala, and make school life peaceful, enjoyable, and stress‑free (or at least stress-reduced 😂).</p>
+
+  <div class="slogan-box" id="sloganBox">Loading slogan...</div>
+
+  <h2 style="margin-top:40px;">🔥 Campaign Hashtags</h2>
+  <div class="hashtags" id="hashtags"></div>
+
+  <h2 id="plan" style="margin-top:40px;">📌 My Plan</h2>
+  <ul>
+    <li>⚡ Faster response to student welfare issues</li>
+    <li>📢 Clear reporting channels so your voice is heard</li>
+    <li>🪑 Better comfort in classrooms & facilities</li>
+    <li>🥤 Chill zones, mental-welfare breaks & stress relief drives</li>
+  </ul>
+
+  <h2 id="manifesto" style="margin-top:40px;">📜 Manifesto</h2>
+  <p>Hey everyone 😄,
+
+I’m officially running for Welfare Director, and my mission is simple: to make student life less stressful and more enjoyable! No more missing WiFi during assignments, no more unnecessary wahala, and no more uncomfortable lecture halls that feel like obstacle courses 😩.
+
+I want to create a campus where your voices are heard, your comfort matters, and your welfare is actually a priority. Together, we’ll tackle stress, fight for better facilities, and make sure student life isn’t just surviving—but thriving.
+
+So, join me in making real change, supporting each other, and turning chaos into comfort. 💥 #ByeByeStress 💙 #YourWelfareMyMission <br> I want a campus where comfort is not a luxury — it’s a right. Where welfare is not ignored. Where stress does not finish us. A better, happier, more organised student life starts here.</p>
+
+  <h2 id="support" style="margin-top:40px;">💖 Support My Campaign</h2>
+  <button class="btn" onclick="alert('Thank you for supporting! 💕')">Support Me</button>
+</div>
+
+<script>
+  const slogans = [
+    "Vote Me — I Will Fight Your Stress Like It Owes Me Money!",
+    "Vote Me Before This School Turns Us to NPCs.",
+    "Welfare Is Dying. I’m the Last Hope.",
+    "I Will Fight Your Problems Physically if Needed.",
+    "Comfort Must Return — Even if I Have to Drag It Back Myself.",
+    "Save the Students, Save the World. Vote Me.",
+    "I’m Not Running for Office… I’m Running from Suffering.",
+    "Vote Me — Let’s End This School’s Wickedness Together.",
+    "Welfare Ambulance: I’m Coming to Rescue All of Us.",
+    "Vote Me Because I Can’t Suffer Alone Again.",
+    "Let’s Scatter Stress Before Stress Scatters Us.",
+    "Choose Me Before This School Collects Our Destiny.",
+    "Welfare Must Welf! By Force!",
+    "If You Don’t Vote Me, Who Will Save Us from Suffering?",
+    "I Came. I Saw. I Declared for Welfare Director."
+  ];
+
+  const hashtags = [
+    "#WelfareOrBust", "#StressFreeSquad", "#VoteMeSaveUs", "#CampusRescueTeam",
+    "#NoMoreWahala", "#ComfortFirstAlways", "#SurviveWithMe", "#WelfareWarrior",
+    "#ByeByeStress", "#ChaosWithACause", "#YourWelfareMyMission", "#ScatterStress"
+  ];
+
+  // Rotate slogans
+  let index = 0;
+  const sloganBox = document.getElementById("sloganBox");
+
+  function updateSlogan() {
+    sloganBox.textContent = slogans[index];
+    index = (index + 1) % slogans.length;
+  }
+  updateSlogan();
+  setInterval(updateSlogan, 2500);
+
+  // Display hashtags
+  const hashtagBox = document.getElementById("hashtags");
+  hashtagBox.innerHTML = hashtags.map(h => `<span>${h}</span>`).join('');
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
